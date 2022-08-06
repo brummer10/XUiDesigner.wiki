@@ -60,4 +60,5 @@ You may need to do a plugin rescan in your host, and then, next time you started
 Some Notes:
 The created Bundle Folder is a git repository, that makes it easy to share around. 
 To remove the UI-Bundle, just type make uninstall from the top level of the created Bundle directory.
+The same workflow works as well for plugins which have there own UI. A newly created UI from XUiDesigner will substitute to original UI in all hosts I've tested so far. To switch back to the original UI, simply uninstall the one from XUiDesigner.
 There is no difference in the workflow when you would create a LV2 plug from a faust dsp file, except that instead load it from the Combo-Box, you've to drop it on the XUiDesigner GUI.  

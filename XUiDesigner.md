@@ -28,6 +28,7 @@ In the next step we arrange the Frames a bit nicer, resize the Output Level Cont
 ![XUiDesigner6](https://i.imgur.com/VxPClfU.png)
 
 So it's time to do a test run. Push the button with the gears on the right bottom, XUiDesigner will compile and run the UI in test mode.
+
 ![XUiDesigner7](https://i.imgur.com/0HdeHFk.png)
 
 If you wish you could change the colours now with the Cairo-Colour-Mixer by click on the Colour wheel. Possible colours been 
@@ -51,7 +52,7 @@ Then, to save your new UI click on the button with the blue arrow on the bottom 
 and press OK. As next a directory chooser dialog will pop up, select were you would save the Bundle and press Select.
 ![XUiDesigner9](https://i.imgur.com/4IOe3wc.png)
 
-That's it, you could now point your terminal into the newly created folder (The folder name will be the name of the plugin with a _UI postfix) and type 
+That's it, you could now point your terminal into the newly created folder (The folder name will be the name of the plugin with a _ui postfix) and type 
 make && make install. 
 
 You may need to do a plugin rescan in your host, and then, next time you started ACE Fluidsynth you will be greeted with your new shiny UI.

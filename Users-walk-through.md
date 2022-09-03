@@ -1,29 +1,29 @@
-1. You need to install (or have installed) the packages:
+# 1. You need to install (or have installed) the packages:
 
 liblilv-dev\
 libboost-dev
 
 
-2. To get the latest development version just do:
+# 2. To get the latest development version just do:
 
 git clone https://github.com/brummer10/XUiDesigner.git \
 cd XUiDesigner\
 make\
 sudo make install
 
-3. To update XUiDesigner from the top directory of XUiDesigner do:
+# 3. To update XUiDesigner from the top directory of XUiDesigner do:
 
 git pull\
 make\
 sudo make install
 
 
-4. The controler images are not part of the designer, here is a online resource for controller sprite images: https://www.g200kg.com/en/webknobman/gallery.php
+# 4. The controler images are not part of the designer, here is a online resource for controller sprite images: https://www.g200kg.com/en/webknobman/gallery.php
 
 Make sure you download them as horizontal frames (on WebKnobMan: Preference > Horizontal) in order to use them with XUiDesigner. Press "Open with WebKnobMan" and select the frame rate (101 is nice) there. It doesn't have to be 101, it could be any number, but 101 frames works best for any min/max value you want to control. With less frames like 31 it may look as if the knob jumps from one value to the next, especially when you've a wide range to control. Also 101 ensures that you could display the middle position. Download the controler images as png files.
 
 
-5. Follow these steps to create a LV2 plugin with GUI from a Faust dsp-file:
+# 5. Follow these steps to create a LV2 plugin with GUI from a Faust dsp-file:
 
 a) Start with a Faust dsp program, lets say: “synthname.dsp”.
 
@@ -51,4 +51,4 @@ h) You will now have the two maps “synthname.lv2” and “synthname_ui.lv2”
 i) If you now open the plugin synthname.lv2 in a lv2-host then the plugin will appear with the XUiDesigner made GUI.
 
 
-6. It is not yet possible to change an existing GUI made with XUiDesigner later on after it has already been exported and installed from the Command Line. So you have to finish the GUI in one session, or else start from scratch if you want to change something. - This will issue be solved later.
+# 6. It is not yet possible to change an existing GUI made with XUiDesigner later on after it has already been exported and installed from the Command Line. So you have to finish the GUI in one session, or else start from scratch if you want to change something. - This will issue be solved later.
